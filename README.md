@@ -1,5 +1,3 @@
-<!-- Replace benameur21 with your exact GitHub username if it's different -->
-
 <div align="center">
 
 <img src="assets/hero.svg" alt="Islem Ben Ameur, AI Engineering student" width="100%" />
@@ -14,6 +12,14 @@ I like opening black boxes: building models, then figuring out *why* they decide
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0e1a)](https://linkedin.com/in/islem-ben-ameur)
 [![Email](https://img.shields.io/badge/Email-Say_hello-ea4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0e1a)](mailto:islambenameur2@gmail.com)
 
+</div>
+
+<br/>
+
+## 💻 Booting profile…
+
+<div align="center">
+<img src="assets/terminal.svg" alt="Animated terminal booting my profile" width="100%" />
 </div>
 
 <br/>
@@ -34,6 +40,16 @@ My journey so far, plotted like a model that keeps learning.
 
 <div align="center">
 <img src="assets/training-curve.svg" alt="Animated training curve of my learning journey" width="100%" />
+</div>
+
+<br/>
+
+## 📡 Skill radar
+
+Where I stand today (dashed pink is where I'm heading next).
+
+<div align="center">
+<img src="assets/radar.svg" alt="Animated radar chart of my skills" width="100%" />
 </div>
 
 <br/>
@@ -61,6 +77,16 @@ Since I care about explainability, here is my own SHAP-style breakdown (with a b
 
 <div align="center">
 <img src="assets/shap-me.svg" alt="SHAP-style feature attribution chart" width="100%" />
+</div>
+
+<br/>
+
+## 🧮 Evaluating my debugging
+
+Every good model deserves a proper evaluation, so here is mine.
+
+<div align="center">
+<img src="assets/confusion-matrix.svg" alt="Humorous confusion matrix: bug or feature" width="100%" />
 </div>
 
 <br/>
