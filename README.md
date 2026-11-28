@@ -1,116 +1,110 @@
 <!-- Replace benameur21 with your exact GitHub username if it's different -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F37626,100:FFB347&height=140&section=header&text=Islem_Ben_Ameur.ipynb&fontSize=40&fontColor=1a1a1a&animation=twinkling&fontAlignY=45&desc=Kernel%3A%20Python%203%20%E2%97%8F%20AI%20Engineering&descSize=16&descAlignY=72" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=230&section=header&text=Islem%20Ben%20Ameur&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineering%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Deep%20Learning&descSize=18&descAlignY=58" alt="header" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=F37626&center=true&vCenter=true&width=720&height=45&lines=import+intelligence+as+ai;model.fit(curiosity%2C+epochs%3D%E2%88%9E);Computer+Vision+%7C+NLP+%7C+GenAI;print(%22Hello%2C+World+%F0%9F%91%8B%22)" alt="Typing animation" />
+<a href="https://github.com/benameur21">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&width=760&height=50&lines=Training+models%2C+not+just+tutorials;Turning+raw+data+into+intelligent+systems;Computer+Vision+%E2%80%A2+NLP+%E2%80%A2+Generative+AI;Currently+loss.backward()+on+life+%F0%9F%9A%80" alt="Typing animation" />
+</a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Status-Training…-00E5FF?style=for-the-badge&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/Epoch-∞-7C4DFF?style=for-the-badge&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/Loss-Decreasing-00E676?style=for-the-badge&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/Coffee-Required-FF9100?style=for-the-badge&labelColor=0d1117" />
 
 </div>
 
----
+<br/>
 
-### 📓 Cell [1] — Introduction
+## 🧠 `model_card.yaml`
 
-```python
->>> whoami()
-
-{
-  "name": "Islem Ben Ameur",
-  "title": "AI Engineering Student",
-  "school": "École Polytechnique de Sousse",
-  "country": "Tunisia 🇹🇳",
-  "background": ["Data Science", "Business Intelligence"]
-}
+```yaml
+name: Islem Ben Ameur
+role: AI Engineering Student
+school: École Polytechnique de Sousse 🇹🇳
+background: [Data Science, Business Intelligence]
+specialties:
+  - Machine Learning
+  - Deep Learning
+  - Computer Vision
+  - Natural Language Processing
+  - Generative AI
+curious_about: [Explainability, Model Development, Emerging AI]
+training_objective: "Build AI that solves real-world problems"
+status: always_learning
 ```
 
-I like understanding how intelligent systems work, then building them. My interests range from model architecture and experimentation to explainability and applied AI.
+<br/>
 
----
-
-### 🔬 Cell [2] — Research Interests
-
-```python
->>> interests = ["Machine Learning", "Deep Learning", "Computer Vision",
-...              "Natural Language Processing", "Generative AI", "Explainable AI"]
->>> for topic in interests:
-...     explore(topic)
-```
+## 📡 Live Signal
 
 <div align="center">
 
-![ML](https://img.shields.io/badge/Machine_Learning-F37626?style=flat-square&logo=scikitlearn&logoColor=white)
-![DL](https://img.shields.io/badge/Deep_Learning-E8590C?style=flat-square&logo=pytorch&logoColor=white)
-![CV](https://img.shields.io/badge/Computer_Vision-6C63FF?style=flat-square&logo=opencv&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-2E7D32?style=flat-square&logo=huggingface&logoColor=white)
-![GenAI](https://img.shields.io/badge/Generative_AI-D81B60?style=flat-square&logo=openai&logoColor=white)
-![XAI](https://img.shields.io/badge/Explainability-0277BD?style=flat-square&logo=target&logoColor=white)
+| 🔬 **Researching** | 🛠️ **Building** | 🌱 **Learning** |
+|:---:|:---:|:---:|
+| AI architectures & algorithms | AI-powered applications | Explainable AI & new models |
 
 </div>
 
----
+<br/>
 
-### 🧰 Cell [3] — Imports
+## ⚙️ Tech Stack
 
-```python
->>> from stack import *
-```
+**🤖 AI / Data**
 
-**AI & Data**
+<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,pandas,numpy,matplotlib&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,pandas,numpy,matplotlib" />
+**🌐 Web & Backend**
 
-**Web & Backend**
+<img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,nextjs,vue,angular,vite,dotnet,cs,java,symfony,blazor,jquery&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,nextjs,vue,angular,vite,dotnet,cs,java,symfony" />
+**🗄️ Databases & Cloud**
 
-**Data & Cloud**
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,oracle,firebase,vercel,apache&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,oracle,firebase,vercel" />
+**🧰 Tools**
 
-**Tools**
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,npm,vscode&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,npm,vscode" />
+<br/>
 
----
+## 🧪 Experiments
 
-### 🚀 Cell [4] — Projects
-
-```python
->>> projects.head()
-```
-
-> Real repositories will show up here as I publish them. Replace the placeholders below with your own repos.
+> Real repositories will appear here as I publish them. Swap the template below with your own projects.
 
 <div align="center">
 
+<!-- Pin your repos with this card style -->
 <a href="https://github.com/benameur21/REPO-NAME">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=benameur21&repo=REPO-NAME&theme=gruvbox&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=benameur21&repo=REPO-NAME&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 </a>
 <a href="https://github.com/benameur21/REPO-NAME-2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=benameur21&repo=REPO-NAME-2&theme=gruvbox&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=benameur21&repo=REPO-NAME-2&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 </a>
 
 </div>
 
----
+<br/>
 
-### 📈 Cell [5] — Evaluation Metrics
+## 📊 Metrics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=benameur21&show_icons=true&theme=gruvbox&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=benameur21&layout=compact&theme=gruvbox&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=benameur21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5FF&icon_color=7C4DFF" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=benameur21&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5FF" />
 
-<br/><br/>
+<br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=benameur21&theme=gruvbox&no-frame=true&no-bg=true&column=6&margin-w=10" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=benameur21&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00E5FF&line=7C4DFF&point=ffffff" />
 
 </div>
 
----
+<br/>
 
-### 🐍 Cell [6] — Training Loop
+## 🐍 Contribution Snake
 
 <div align="center">
 
@@ -122,23 +116,19 @@ I like understanding how intelligent systems work, then building them. My intere
 
 </div>
 
----
+<br/>
 
-### 📬 Cell [7] — Contact
-
-```python
->>> send_message(to="Islem")
-```
+## 📬 Let's Connect
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/islem-ben-ameur)
-[![Email](https://img.shields.io/badge/Email-Send_Message-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:islambenameur2@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Islem_Ben_Ameur-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/islem-ben-ameur)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:islambenameur2@gmail.com)
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=benameur21&label=Kernel+Runs&color=F37626&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=benameur21&label=Visitors&color=00E5FF&style=for-the-badge&labelColor=0d1117" />
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F37626,100:FFB347&height=60&section=footer" alt="footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=120&section=footer" alt="footer" />
