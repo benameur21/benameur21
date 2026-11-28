@@ -28,6 +28,16 @@ Every dot is a topic I explore. The white point is my attention, drifting betwee
 
 <br/>
 
+## 📉 My training curve
+
+My journey so far, plotted like a model that keeps learning.
+
+<div align="center">
+<img src="assets/training-curve.svg" alt="Animated training curve of my learning journey" width="100%" />
+</div>
+
+<br/>
+
 ## 🧪 Lab notes
 
 Two projects from my lab, pulled live from their repositories.
@@ -55,8 +65,24 @@ Since I care about explainability, here is my own SHAP-style breakdown (with a b
 
 <br/>
 
-<details>
-<summary><b>🧰 Open my tech stack</b></summary>
+## 🎯 Where my attention goes
+
+If my mission were a sentence, this is where a transformer would look.
+
+<div align="center">
+<img src="assets/attention.svg" alt="Self-attention visualization of my mission" width="100%" />
+</div>
+
+<br/>
+
+<details open>
+<summary><b>🧰 My tech stack</b></summary>
+
+<br/>
+
+<div align="center">
+<img src="assets/stack-marquee.svg" alt="Scrolling list of technologies" width="100%" />
+</div>
 
 <br/>
 
@@ -78,8 +104,8 @@ Since I care about explainability, here is my own SHAP-style breakdown (with a b
 
 </details>
 
-<details>
-<summary><b>🐍 Open the contribution snake</b></summary>
+<details open>
+<summary><b>🐍 Contribution snake</b></summary>
 
 <br/>
 
