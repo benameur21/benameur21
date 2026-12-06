@@ -56,18 +56,20 @@ Where I stand today (dashed pink is where I'm heading next).
 
 ## 🧪 Lab notes
 
-Two projects from my lab, pulled live from their repositories.
+Two projects from my lab. Click a card to open the repository.
 
 <div align="center">
 
 <a href="https://github.com/benameur21/HepaXAI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=benameur21&repo=HepaXAI&show_owner=false&bg_color=0a0e1a&title_color=22d3ee&text_color=b7c3e0&icon_color=a78bfa&border_color=243056" alt="HepaXAI" />
+  <img src="assets/card-hepaxai.svg" alt="HepaXAI" width="49%" />
 </a>
 <a href="https://github.com/benameur21/Visual-Embeddings">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=benameur21&repo=Visual-Embeddings&show_owner=false&bg_color=0a0e1a&title_color=22d3ee&text_color=b7c3e0&icon_color=a78bfa&border_color=243056" alt="Visual-Embeddings" />
+  <img src="assets/card-visual-embeddings.svg" alt="Visual-Embeddings" width="49%" />
 </a>
 
 </div>
+
+<br/>
 
 <br/>
 
