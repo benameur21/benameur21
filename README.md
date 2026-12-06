@@ -4,7 +4,7 @@
 
 <br/>
 
-I'm an **Data Science & AI Engineering student** at École Polytechnique de Sousse, with a background in **Data Science and Business Intelligence**.
+I'm a **Data Science & AI Engineering student** at École Polytechnique de Sousse, with a background in **Data Science and Business Intelligence**.
 I like opening black boxes: building models, then figuring out *why* they decide what they decide.
 
 <br/>
